@@ -1,0 +1,53 @@
+[0:00 — HOOK]
+Hello everyone. Today, I am excited to show you OneBook AI, an agentic gamified learning platform. We built this platform because traditional online learning lacks engagement and fails to adapt to individual student needs, leading to high drop-out rates. OneBook AI changes this by combining a team of specialized AI agents to adapt, tutor, and gamify technical subjects for every user.
+
+(pause)
+
+[0:20 — WHAT IT IS]
+OneBook AI fits in the Agents for Good education track. It uses multiple AI agents working together under the Google Agent Development Kit framework to deliver personalized roadmaps, adaptive quizzes, direct tutoring, and gamified leveling rewards.
+
+(pause)
+
+[0:40 — SHOW THE BANNER]
+(show assets/cover_page_banner.png)
+As you can see on our cover banner, OneBook AI provides three core features: Adaptive Roadmaps, Intelligent Tutoring, and Gamified Quests, all wrapped in a premium modern design.
+
+(pause)
+
+[1:00 — ARCHITECTURE]
+(show assets/architecture_diagram.png)
+Let's walk through the architecture behind the scene. Every input first goes through our Security Checkpoint node. This node scrubs PII like emails and phone numbers, checks for prompt injection, and runs content rules to block academic cheating.
+If a security issue is found, it triggers the Security Event Handler to safely refuse processing.
+If it passes, control goes to our main Orchestrator Agent. The Orchestrator does not do everything itself; instead, it uses AgentTools to delegate tasks to five specialized agents:
+- The Roadmap Agent creates customized modules and daily quests.
+- The Tutor Agent explains concepts by querying the MCP study library.
+- The Quiz Agent creates adaptive MCQs.
+- The Evaluation Agent grades answers and updates student XP.
+- And the Recommendation Agent reviews history to recommend the next missions.
+All of this links directly to our stateful Model Context Protocol database server. When a roadmap is ready, we pause at the Human Approval node to request user confirmation before starting.
+
+(pause)
+
+[2:00 — LIVE DEMO]
+(switch to playground at localhost:18081)
+Let's see it in action. I will type "Create a gamified learning roadmap for learning Python Loops."
+(pause and wait for generation)
+Notice how the system delegates to the Roadmap Agent and then triggers a Human-in-the-Loop pause asking: "Do you approve this roadmap?"
+I will reply "yes". The quests are now unlocked and stored in the database.
+Next, let's ask for tutoring: "Explain what a loop is in programming with a simple analogy."
+(pause and wait for explanation)
+The Tutor Agent calls the study library tool to retrieve definitions and returns a tailored explanation comparing a loop to a running track, suitable for my current level.
+Now let's ask: "Give me a quiz about programming loops."
+(pause and wait for quiz)
+The Quiz Agent generates three multiple-choice questions. Once I submit my answers, the Evaluation Agent grades them, adds XP to my profile, and awards badges using the MCP server.
+
+(pause)
+
+[3:00 — SECURITY & MCP]
+Our security checkpoint safeguards user privacy by redacting data, while keeping our audit logs structured in JSON. The FastMCP database server provides persistent state management, ensuring the student's XP, level, active quests, and learning library are safely stored and updated across different modules.
+
+(pause)
+
+[3:30 — IMPACT / CLOSE]
+By combining specialized AI coordination with gamification and human-in-the-loop gates, OneBook AI turns static reading into an active, rewarding journey. It increases student completion rates and adapts dynamically to help students learn technical topics faster.
+Thank you!

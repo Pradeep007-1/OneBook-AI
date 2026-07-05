@@ -1,0 +1,36 @@
+{
+  "student_1": {
+    "student_id": "student_1",
+    "name": "Alex",
+    "xp": 45,
+    "level": 1,
+    "streak": 2,
+    "badges": [
+      "Java Novice"
+    ],
+    "completed_missions": [],
+    "weak_topics": [],
+    "active_roadmap": {
+      "topic": "Python Loops",
+      "modules": [
+        "Module 1: Introduction to Loops (for, while basics, range() function)",
+        "Module 2: Loop Control Statements (break, continue, else clauses)",
+        "Module 3: Advanced Loop Techniques (nested loops, list comprehensions, iterators and generators)"
+      ],
+      "quests": [
+        {
+          "quest_name": "Daily Code Challenge: Write a 'for' loop to print numbers from 1 to 10.",
+          "xp_reward": 50
+        },
+        {
+          "quest_name": "Debug Challenge: Fix a 'while' loop that's stuck in an infinite loop.",
+          "xp_reward": 75
+        },
+        {
+          "quest_name": "Feature Implementer: Use a 'for' loop with a 'break' statement to find the first even number in a list.",
+          "xp_reward": 100
+        }
+      ]
+    }
+  }
+}
